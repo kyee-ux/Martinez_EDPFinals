@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Evolution Timeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       DYNAMIC SIDEBAR NAVIGATION
+  ══════════════════════════════════════════ -->
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="sidebar" id="sidebar" aria-hidden="true">
+
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">✕</button>
+    <div class="sidebar-inner">
+      <p class="sidebar-label">Navigation</p>
+      <ul>
+        <li><a href="#hero"          class="nav-link" data-section="00">Home</a></li>
+        <li><a href="#about"         class="nav-link" data-section="01">About</a></li>
+        <li><a href="#timeline"      class="nav-link" data-section="02">Timeline</a></li>
+        <li><a href="#eras"          class="nav-link" data-section="03">Tech Eras</a></li>
+        <li><a href="#video-section" class="nav-link" data-section="04">Video</a></li>
+        <li><a href="#contact"       class="nav-link" data-section="05">Contact</a></li>
+      </ul>
+      <div class="sidebar-footer">
+        <p>PF 302 — Event Driven Programming</p>
+        <p>Mater Dei College</p>
+      </div>
+    </div>
+  </nav>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ══════════════════════════════════════════
+       HERO — PAGE LOAD + PARALLAX
+  ══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-parallax-bg" id="heroBg"></div>
+    <div class="hero-noise"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-load">PF 302 · Event Driven Programming</div>
+      <h1 class="hero-title">
+        <span class="line reveal-load delay-1">Tech</span>
+        <span class="line accent reveal-load delay-2">Evolution</span>
+        <span class="line reveal-load delay-3">Timeline</span>
+      </h1>
+      <p class="hero-sub reveal-load delay-4">From vacuum tubes to artificial intelligence — scroll through the moments that changed everything.</p>
+      <div class="hero-cta reveal-load delay-4">
+        <button class="btn-primary" id="heroCta">Begin Journey ↓</button>
+       
+      </div>
+    </div>
+    <div class="hero-scroll-hint" id="scrollHint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="particles" id="particles"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ABOUT SECTION
+  ══════════════════════════════════════════ -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="section-meta scroll-reveal">
+        <span class="section-num">01</span>
+        <span class="section-line"></span>
+        <span class="section-tag">About This Project</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text scroll-reveal delay-1">
+          <h2 class="section-title">Technology<br /><em>Shapes Us.</em></h2>
+          <p>From the first mechanical computers in the 1940s to today's AI revolution, every decade brought a breakthrough that transformed how humans live, work, and connect.</p>
+          <p>This interactive timeline takes you through the milestones — scroll to reveal each era, hover to explore, and experience how JavaScript events bring history to life.</p>
+         
+        </div>
+        <div class="about-stats scroll-reveal delay-2">
+          <div class="stat-card">
+            <span class="stat-num" data-target="80">0</span>
+            <span class="stat-label">Years of History</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="8">0</span>
+            <span class="stat-label">Key Milestones</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="6">0</span>
+            <span class="stat-label">Tech Eras</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="10">0</span>
+            <span class="stat-label">JS Event Types</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TECH EVOLUTION TIMELINE
+  ══════════════════════════════════════════ -->
+  <section class="timeline-section section-pad" id="timeline">
+    <div class="container">
+      <div class="section-meta scroll-reveal">
+        <span class="section-num">02</span>
+        <span class="section-line"></span>
+        <span class="section-tag">The Timeline</span>
+      </div>
+      <h2 class="section-title center scroll-reveal">Milestones That<br /><em>Defined Us.</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item scroll-reveal" data-side="left">
+          <div class="timeline-dot"><span class="dot-icon">🖥️</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/eniac.jpg" alt="ENIAC first computer 1945" class="timeline-img" loading="lazy">
+            <div class="timeline-year">1945</div>
+            <h3>ENIAC — The First Computer</h3>
+            <p>The Electronic Numerical Integrator and Computer became the world's first general-purpose electronic digital computer. Weighing 30 tons and filling an entire room, it performed 5,000 additions per second — a miracle of its time.</p>
+            <div class="timeline-tag-badge">Hardware Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal delay-1" data-side="right">
+          <div class="timeline-dot"><span class="dot-icon">🔬</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/int.jpg" alt="Integrated Circuit invention 1958" class="timeline-img" loading="lazy">
+            <div class="timeline-year">1958</div>
+            <h3>The Integrated Circuit</h3>
+            <p>Jack Kilby at Texas Instruments invented the integrated circuit, shrinking what once filled entire rooms into a single chip. This invention launched the semiconductor age and made all modern electronics possible.</p>
+            <div class="timeline-tag-badge">Hardware Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal" data-side="left">
+          <div class="timeline-dot"><span class="dot-icon">🌐</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/arpanet.jpg" alt="ARPANET birth of internet 1969" class="timeline-img" loading="lazy">
+            <div class="timeline-year">1969</div>
+            <h3>ARPANET — Birth of the Internet</h3>
+            <p>The U.S. Department of Defense launched ARPANET, the first packet-switching network. On October 29, 1969, the first message ("lo") was sent between UCLA and Stanford — the internet had taken its first breath.</p>
+            <div class="timeline-tag-badge">Networking Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal delay-1" data-side="right">
+          <div class="timeline-dot"><span class="dot-icon">🍎</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/apple.jpg" alt="Apple I personal computing 1976" class="timeline-img" loading="lazy">
+            <div class="timeline-year">1976</div>
+            <h3>Apple I — Personal Computing Begins</h3>
+            <p>Steve Wozniak built the Apple I and Steve Jobs sold it for $666.66. It launched the personal computing revolution — the idea that a computer could sit on your desk, in your home, used by anyone, not just scientists.</p>
+            <div class="timeline-tag-badge">PC Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>  
+
+        <div class="timeline-item scroll-reveal" data-side="left">
+          <div class="timeline-dot"><span class="dot-icon">🕸️</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/www.jpg" alt="World Wide Web public 1991" class="timeline-img" loading="lazy">
+            <div class="timeline-year">1991</div>
+            <h3>World Wide Web Goes Public</h3>
+            <p>Tim Berners-Lee released the World Wide Web to the public. What started as a document-sharing system at CERN became the foundation of the modern internet — websites, browsers, and the information age as we know it.</p>
+            <div class="timeline-tag-badge">Internet Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal delay-1" data-side="right">
+          <div class="timeline-dot"><span class="dot-icon">📱</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/iphone.jpg" alt="iPhone mobile revolution 2007" class="timeline-img" loading="lazy">
+            <div class="timeline-year">2007</div>
+            <h3>iPhone — The Mobile Revolution</h3>
+            <p>Steve Jobs unveiled the iPhone: "An iPod, a phone, and an internet communicator." It redefined what a phone could be, birthed the app economy, and put a supercomputer in everyone's pocket — changing human behavior forever.</p>
+            <div class="timeline-tag-badge">Mobile Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal" data-side="left">
+          <div class="timeline-dot"><span class="dot-icon">☁️</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/cloud.jpg" alt="Cloud computing mainstream 2012" class="timeline-img" loading="lazy">
+            <div class="timeline-year">2012</div>
+            <h3>The Cloud Goes Mainstream</h3>
+            <p>Amazon Web Services, Google Cloud, and Microsoft Azure transformed how software is built and deployed. Startups could scale globally overnight. The cloud era decentralized computing power and created the modern tech industry.</p>
+            <div class="timeline-tag-badge">Cloud Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-reveal delay-1" data-side="right">
+          <div class="timeline-dot"><span class="dot-icon">🤖</span></div>
+          <div class="timeline-card" tabindex="0">
+<img src="media/timeline/chatgpt.jpg" alt="ChatGPT AI revolution 2022" class="timeline-img" loading="lazy">
+            <div class="timeline-year">2022</div>
+            <h3>ChatGPT — The AI Revolution</h3>
+            <p>OpenAI launched ChatGPT, reaching 100 million users in just 2 months — the fastest product adoption in history. Generative AI changed how we write, code, create, and think. The AI era had officially begun.</p>
+            <div class="timeline-tag-badge">AI Era</div>
+            <div class="feature-hover-bar"></div>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TECH ERAS PARALLAX GALLERY
+  ══════════════════════════════════════════ -->
+  <section class="gallery section-pad" id="eras">
+    <div class="container">
+      <div class="section-meta scroll-reveal">
+        <span class="section-num">03</span>
+        <span class="section-line"></span>
+        <span class="section-tag">Tech Eras at a Glance</span>
+      </div>
+      <h2 class="section-title center scroll-reveal">Six Eras,<br /><em>One Story.</em></h2>
+    </div>
+    <div class="parallax-strip">
+      <div class="parallax-item" data-speed="0.2">
+        <div class="parallax-img">
+          <img src="media/timeline/eniac.jpg" alt="Hardware Era 1940s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">1940s</span>
+            <span class="era-name">Hardware Era</span>
+          </div>
+        </div>
+      </div>
+      <div class="parallax-item" data-speed="0.38">
+        <div class="parallax-img">
+          <img src="media/timeline/arpanet.jpg" alt="Networking Era 1960s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">1960s</span>
+            <span class="era-name">Networking Era</span>
+          </div>
+        </div>
+      </div>
+      <div class="parallax-item" data-speed="0.15">
+        <div class="parallax-img">
+          <img src="media/timeline/apple.jpg" alt="PC Era 1980s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">1980s</span>
+            <span class="era-name">PC Era</span>
+          </div>
+        </div>
+      </div>
+      <div class="parallax-item" data-speed="0.32">
+        <div class="parallax-img">
+          <img src="media/timeline/www.jpg" alt="Internet Era 1990s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">1990s</span>
+            <span class="era-name">Internet Era</span>
+          </div>
+        </div>
+      </div>
+      <div class="parallax-item" data-speed="0.25">
+        <div class="parallax-img">
+          <img src="media/timeline/iphone.jpg" alt="Mobile Era 2000s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">2000s</span>
+            <span class="era-name">Mobile Era</span>
+          </div>
+        </div>
+      </div>
+      <div class="parallax-item" data-speed="0.42">
+        <div class="parallax-img">
+          <img src="media/timeline/chatgpt.jpg" alt="AI Era 2020s" class="era-img" loading="lazy">
+          <div class="era-label">
+            <span class="era-year">2020s</span>
+            <span class="era-name">AI Era</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       VIDEO SECTION
+  ══════════════════════════════════════════ -->
+  <section class="video-section section-pad" id="video-section">
+    <div class="container">
+      <div class="section-meta scroll-reveal">
+        <span class="section-num">04</span>
+        <span class="section-line"></span>
+        <span class="section-tag">The Story in Motion</span>
+      </div>
+      <h2 class="section-title center scroll-reveal">Watch Tech<br /><em>Evolve.</em></h2>
+      <p class="section-sub scroll-reveal delay-1">A look back at the innovations that shaped the digital world. Press play and witness history unfold.</p>
+      <div class="video-wrapper scroll-reveal delay-2">
+        <video id="mainVideo" preload="metadata" playsinline>
+          <source src="media/The Evolution of Technology.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay" id="videoOverlay">
+          <button class="video-play-btn" id="videoPlayBtn" aria-label="Play video">▶</button>
+        </div>
+        <div class="video-controls">
+          <div class="video-progress-bar">
+            <div class="video-progress-fill" id="videoProgressFill"></div>
+          </div>
+          <div class="video-info">
+            <span id="videoStatus">Ready to play</span>
+            <span id="videoTime">0:00 / 0:00</span>
+          </div>
+        </div>
+        <div class="video-event-badge" id="videoEventBadge"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACT FORM
+  ══════════════════════════════════════════ -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-meta scroll-reveal">
+        <span class="section-num">05</span>
+        <span class="section-line"></span>
+        <span class="section-tag">Leave Your Mark</span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-text scroll-reveal">
+          <h2 class="section-title">What Era<br /><em>Moves You?</em></h2>
+          <p>Every revolution starts with a person who cared enough to share an idea. Which tech era do you think changed the world most? Leave your thoughts below.</p>
+    
+        </div>
+        <form class="contact-form scroll-reveal delay-2" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nameInput">Your Name</label>
+            <input type="text" id="nameInput" name="name" placeholder="Enter your name..." autocomplete="off" />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="emailInput">Email Address</label>
+            <input type="email" id="emailInput" name="email" placeholder="your@email.com" autocomplete="off" />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="messageInput">Your Thoughts on Tech Evolution</label>
+            <textarea id="messageInput" name="message" rows="4" placeholder="Which era changed the world most? Tell us why..."></textarea>
+            <span class="form-error" id="messageError"></span>
+            <span class="char-count" id="charCount">0 / 300</span>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="submitBtn">Submit Thoughts ↗</button>
+          <div class="form-success" id="formSuccess">
+            ✅ Thanks! Your thoughts on tech evolution have been submitted.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Tech Evolution Timeline</p>
+      </div>
+  
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <div class="resize-indicator" id="resizeIndicator"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
